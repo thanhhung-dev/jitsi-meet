@@ -165,6 +165,8 @@ class Watermarks extends Component<IProps, State> {
         if (_showJitsiWatermark) {
             const style = {
                 backgroundImage: `url(${_logoUrl})`,
+                width: '200px',
+                height: '40px',
                 position: _logoLink ? 'static' : 'absolute'
             } as const;
 

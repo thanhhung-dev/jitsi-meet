@@ -2,6 +2,7 @@
  * Keys of localStorage that are used by jibri.
  */
 export default [
+    'APP_NAME',
     'callStatsUserName',
     'displayname',
     'email',
